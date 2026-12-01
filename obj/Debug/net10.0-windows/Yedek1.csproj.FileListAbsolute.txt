@@ -1,0 +1,208 @@
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.csproj.AssemblyReference.cache
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.Form1.resources
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.csproj.GenerateResource.cache
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.GeneratedMSBuildEditorConfig.editorconfig
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.AssemblyInfoInputs.cache
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.AssemblyInfo.cs
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.csproj.CoreCompileInputs.cache
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\Yedek1.exe
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\Yedek1.deps.json
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\Yedek1.runtimeconfig.json
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\Yedek1.dll
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\Yedek1.pdb
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\SİNEMA OTOMASYONU\Yedek1\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.csproj.Up2Date
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.dll
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\refint\Yedek1.dll
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.pdb
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\Yedek1.genruntimeconfig.cache
+C:\SİNEMA OTOMASYONU\Yedek1\obj\Debug\net10.0-windows\ref\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\Yedek1.exe
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\Yedek1.deps.json
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\Yedek1.runtimeconfig.json
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\Yedek1.pdb
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.csproj.AssemblyReference.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.Form1.resources
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.csproj.GenerateResource.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.AssemblyInfoInputs.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.AssemblyInfo.cs
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.csproj.CoreCompileInputs.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.csproj.Up2Date
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\refint\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.pdb
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\Yedek1.genruntimeconfig.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Yedek1\obj\Debug\net10.0-windows\ref\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Yedek1.exe
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Yedek1.deps.json
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Yedek1.runtimeconfig.json
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Yedek1.pdb
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.csproj.AssemblyReference.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.Form1.resources
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.csproj.GenerateResource.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.AssemblyInfoInputs.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.AssemblyInfo.cs
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.csproj.CoreCompileInputs.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.csproj.Up2Date
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\refint\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.pdb
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\Yedek1.genruntimeconfig.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\Ali Hoca Projesi\obj\Debug\net10.0-windows\ref\Yedek1.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.exe
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.deps.json
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.runtimeconfig.json
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.pdb
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.csproj.AssemblyReference.cache
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.Form1.resources
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.csproj.GenerateResource.cache
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.GeneratedMSBuildEditorConfig.editorconfig
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.AssemblyInfoInputs.cache
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.AssemblyInfo.cs
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.csproj.CoreCompileInputs.cache
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.csproj.Up2Date
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.dll
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\refint\Yedek1.dll
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.pdb
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.genruntimeconfig.cache
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\ref\Yedek1.dll
+C:\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.Properties.Resources.resources
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.exe
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.deps.json
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.runtimeconfig.json
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Yedek1.pdb
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.csproj.AssemblyReference.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.FisFormu.resources
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.Form1.resources
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.Properties.Resources.resources
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.SatisGecmisiFormu.resources
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.csproj.GenerateResource.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.AssemblyInfoInputs.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.AssemblyInfo.cs
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.csproj.CoreCompileInputs.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.csproj.Up2Date
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\refint\Yedek1.dll
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.pdb
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\Yedek1.genruntimeconfig.cache
+C:\Users\aslbl\OneDrive\Ekler\Desktop\ALİ HOCA PROJE\obj\Debug\net10.0-windows\ref\Yedek1.dll

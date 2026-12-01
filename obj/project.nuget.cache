@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "VMtuXsH0kRg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\aslbl\\OneDrive\\Ekler\\Desktop\\ALİ HOCA PROJE\\Yedek1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.13\\microsoft.bcl.cryptography.10.0.13.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.data.sqlclient\\8.0.0-preview1.26313.4\\microsoft.data.sqlclient.8.0.0-preview1.26313.4.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\8.0.0-preview1.26313.4\\microsoft.data.sqlclient.extensions.abstractions.8.0.0-preview1.26313.4.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\8.0.0-preview1.26313.4\\microsoft.data.sqlclient.internal.logging.8.0.0-preview1.26313.4.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\8.0.0-preview1.26309.4\\microsoft.data.sqlclient.sni.runtime.8.0.0-preview1.26309.4.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\10.0.13\\microsoft.extensions.caching.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.extensions.caching.memory\\10.0.13\\microsoft.extensions.caching.memory.10.0.13.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.13\\microsoft.extensions.dependencyinjection.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.13\\microsoft.extensions.logging.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.extensions.options\\10.0.13\\microsoft.extensions.options.10.0.13.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.13\\microsoft.extensions.primitives.10.0.13.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\runtime.win-x64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\runtime.win-x86.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x86.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\system.data.sqlclient\\4.9.1\\system.data.sqlclient.4.9.1.nupkg.sha512",
+    "C:\\Users\\aslbl\\.nuget\\packages\\system.threading.ratelimiting\\10.0.13\\system.threading.ratelimiting.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}
